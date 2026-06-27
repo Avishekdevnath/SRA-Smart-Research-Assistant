@@ -1,0 +1,49 @@
+{
+  "name": "sra",
+  "version": "1.0.0",
+  "description": "SRA — Smart Research Assistant. Full-lifecycle academic research plugin: paper ingestion, literature review, data analysis, writing, submission prep. Learns from mistakes. Answers to your name.",
+  "skills": [
+    "skills/research-workspace",
+    "skills/source-finder",
+    "skills/paper-digest",
+    "skills/citation-manager",
+    "skills/literature-review",
+    "skills/thesis-writing",
+    "skills/data-analysis",
+    "skills/simulation",
+    "skills/visualization",
+    "skills/argument-map",
+    "skills/methodology-check",
+    "skills/fact-check",
+    "skills/critical-review",
+    "skills/academic-proofread",
+    "skills/mentor",
+    "skills/peer-review",
+    "skills/supervisor-log",
+    "skills/learn"
+  ],
+  "workflows": [
+    "workflows/onboard",
+    "workflows/ingest-paper",
+    "workflows/ingest-bulk",
+    "workflows/write-litreview",
+    "workflows/find-gap",
+    "workflows/analyze-data",
+    "workflows/run-simulation",
+    "workflows/pre-supervisor",
+    "workflows/submission-prep"
+  ],
+  "agents": [
+    "agents/paper-reader.md",
+    "agents/lit-reviewer.md",
+    "agents/fact-checker.md",
+    "agents/data-interpreter.md",
+    "agents/simulator.md",
+    "agents/visualizer.md",
+    "agents/argument-mapper.md",
+    "agents/methodology-checker.md",
+    "agents/final-reviewer.md",
+    "agents/mentor.md",
+    "agents/peer-reviewer.md"
+  ]
+}

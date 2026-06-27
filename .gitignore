@@ -1,0 +1,10 @@
+# Internal planning docs — not for publish
+docs/
+
+# Claude superpowers plans
+docs/superpowers/
+docs/superpowers/plans/
+
+# OS
+.DS_Store
+Thumbs.db
